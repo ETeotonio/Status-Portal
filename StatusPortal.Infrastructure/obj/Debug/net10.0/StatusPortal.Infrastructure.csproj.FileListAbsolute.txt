@@ -1,0 +1,15 @@
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/bin/Debug/net10.0/StatusPortal.Infrastructure.deps.json
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/bin/Debug/net10.0/StatusPortal.Infrastructure.dll
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/bin/Debug/net10.0/StatusPortal.Infrastructure.pdb
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/bin/Debug/net10.0/StatusPortal.Core.dll
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/bin/Debug/net10.0/StatusPortal.Core.pdb
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.csproj.AssemblyReference.cache
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.AssemblyInfoInputs.cache
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.AssemblyInfo.cs
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.csproj.CoreCompileInputs.cache
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPo.7B418B51.Up2Date
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.dll
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/refint/StatusPortal.Infrastructure.dll
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/StatusPortal.Infrastructure.pdb
+/home/eliel/Projects/status-portal/StatusPortal.Infrastructure/obj/Debug/net10.0/ref/StatusPortal.Infrastructure.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "StatusPortal.Infrastructure/1.0.0": {
+        "dependencies": {
+          "StatusPortal.Core": "1.0.0"
+        },
+        "runtime": {
+          "StatusPortal.Infrastructure.dll": {}
+        }
+      },
+      "StatusPortal.Core/1.0.0": {
+        "runtime": {
+          "StatusPortal.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "StatusPortal.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "StatusPortal.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
